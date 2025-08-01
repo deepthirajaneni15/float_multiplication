@@ -12,4 +12,6 @@ int main(){
      printf("multiplication of number is: %f\n",multiplication);
 
 
+     return 0;
+ }
 
