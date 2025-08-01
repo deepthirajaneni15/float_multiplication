@@ -9,4 +9,7 @@ int main(){
      multiplication=num1*num2;
 
 
+     printf("multiplication of number is: %f\n",multiplication);
+
+
 
