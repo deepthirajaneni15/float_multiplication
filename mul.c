@@ -5,4 +5,8 @@ int main(){
 
      printf("enter two numbers: ");
      scanf("%f %f",&num1,&num2);
+     
+     multiplication=num1*num2;
+
+
 
